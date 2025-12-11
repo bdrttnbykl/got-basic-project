@@ -18,6 +18,6 @@ data class CharacterEntity(
     val death: String,
     val quotes: String,
 
-    val image: Int
+    val image: String
 )
 

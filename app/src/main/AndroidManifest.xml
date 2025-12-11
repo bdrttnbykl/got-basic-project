@@ -12,8 +12,27 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MyApplication3">
 
+        <!-- 🔥 QUIZ ACTIVITY (EKLENDİ) -->
+        <activity
+            android:name=".QuizActivity"
+            android:exported="false" />
 
-    <!-- Splash ekranı launcher olacak -->
+        <activity
+            android:name=".CharacterDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HouseMembersActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+
         <activity
             android:name=".SplashActivity"
             android:exported="true">
@@ -23,16 +42,5 @@
             </intent-filter>
         </activity>
 
-        <!-- Ana ekran -->
-        <activity
-            android:name=".MainActivity"
-            android:exported="true" />
-
-        <!-- Diğer ekran -->
-        <activity
-            android:name=".MainActivity2"
-            android:exported="false" />
-
     </application>
-
 </manifest>
