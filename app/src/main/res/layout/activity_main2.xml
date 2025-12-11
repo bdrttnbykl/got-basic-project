@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- KAPAK FOTOĞRAFİ -->
+        <ImageView
+            android:id="@+id/detailImage"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/jon_snow"/>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- İSİM -->
+            <TextView
+                android:id="@+id/detailName"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- ÜNVAN / HOUSE -->
+            <TextView
+                android:id="@+id/detailHouse"
+                android:textSize="18sp"
+                android:textColor="#666666"
+                android:layout_marginTop="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- KISA AÇIKLAMA -->
+            <TextView
+                android:id="@+id/detailDesc"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:layout_marginTop="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- DETAY BAŞLIK -->
+            <TextView
+                android:text="Detaylı Bilgi"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- DETAY METİN -->
+            <TextView
+                android:id="@+id/detailText"
+                android:textSize="16sp"
+                android:textColor="#444444"
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- DOĞUM -->
+            <TextView
+                android:id="@+id/detailBorn"
+                android:textSize="16sp"
+                android:textColor="#444444"
+                android:layout_marginTop="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- ÖLÜM -->
+            <TextView
+                android:id="@+id/detailDeath"
+                android:textSize="16sp"
+                android:textColor="#444444"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- ALINTI -->
+            <TextView
+                android:id="@+id/detailQuotes"
+                android:textStyle="italic"
+                android:textSize="18sp"
+                android:textColor="#111111"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
